@@ -177,7 +177,16 @@
         </service>
 
         
-
+        <activity android:name=".ReviewActivity"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="nikochan-in-app-review" android:host="review" />
+            </intent-filter>
+        </activity>
         
     </application>
 </manifest>
