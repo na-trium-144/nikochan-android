@@ -3,3 +3,5 @@ build/
 *.aab
 *.apk
 *.idsig
+.idea/
+local.properties
