@@ -25,7 +25,17 @@ git merge base
 bubblewrap build
 ```
 
-mainブランチでは
-https://bandarra.me/posts/Integrating-in-app-reviews-with-Trusted-Web-Activity
-https://github.com/pwa-builder/PWABuilder/issues/4896
-に従ってin-app-reviewを実装してある
+mainブランチではbubblewrapが生成するプロジェクトに以下の変更を加えている
+
+* in-app-reviewを実装
+    * https://bandarra.me/posts/Integrating-in-app-reviews-with-Trusted-Web-Activity
+    * https://github.com/pwa-builder/PWABuilder/issues/4896
+* minSdkVersionを21から24(Android7)に上げている。
+    * Android6以下はChromeが111より古いのでおそらくNikochanは動かない
+    * minSdkVersionを26(Android8)まで上げるとさらに1割サイズを削減できるが、
+    * 28(Android9)まで上げるとなぜか逆に増える...
+* アプリの最適化
+    * https://developer.android.com/topic/performance/app-optimization/enable-app-optimization?hl=ja
+* screen_orientationをanyではなくunspecifiedにすると回転のバグが解決する
+    * https://github.com/GoogleChromeLabs/bubblewrap/issues/678
+* splashアイコンの背景が邪魔なので透過に (& サイズ削減)
