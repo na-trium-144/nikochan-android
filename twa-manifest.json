@@ -12,7 +12,7 @@
   "navigationDividerColorDark": "#441306",
   "backgroundColor": "#F0F9FF",
   "enableNotifications": false,
-  "startUrl": "/?utm_source=homescreen",
+  "startUrl": "/?utm_source=nikochan.twa",
   "iconUrl": "https://nikochan.utcode.net/assets/app-icon-512-any.png?v=2",
   "maskableIconUrl": "https://nikochan.utcode.net/assets/app-icon-512.png?v=2",
   "splashScreenFadeOutDuration": 300,

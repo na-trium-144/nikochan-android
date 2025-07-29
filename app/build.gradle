@@ -23,7 +23,7 @@ plugins {
 def twaManifest = [
     applicationId: 'net.utcode.nikochan.twa',
     hostName: 'nikochan.utcode.net', // The domain being opened in the TWA.
-    launchUrl: '/?utm_source=homescreen', // The start path for the TWA. Must be relative to the domain.
+    launchUrl: '/?utm_source=nikochan.twa', // The start path for the TWA. Must be relative to the domain.
     name: 'Falling Nikochan', // The application name.
     launcherName: 'Nikochan', // The name shown on the Android Launcher.
     themeColor: '#B8E6FE', // The color used for the status bar.
