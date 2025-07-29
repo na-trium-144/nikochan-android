@@ -1,16 +1,15 @@
 # nikochan-android
 
-[Bubblewrap CLI](https://github.com/GoogleChromeLabs/bubblewrap/blob/main/packages/cli/README.md) をインストール
+[Bubblewrap CLI](https://github.com/GoogleChromeLabs/bubblewrap/blob/main/packages/cli/README.md)
 ```sh
-npm i -g @bubblewrap/cli@latest
+npm ci
 ```
 
 baseブランチでバージョンを更新してプロジェクトを再作成する。
 app/src/main/res/xml/shortcuts.xml はbuild時になぜか変更されるのでどっちでもいい
 ```sh
 git switch base
-bubblewrap update --appVersionName=25.xx.yy
-pngquant --ext .png --speed 1 `fd .png` --force
+npm run update  # 今日の日付(25.xx.yy)をversionNameとして入力
 git add -A
 git commit -m "ver.x"
 git push
@@ -22,7 +21,7 @@ git push
 ```sh
 git switch main
 git merge base
-bubblewrap build
+npm run build
 ```
 
 mainブランチではbubblewrapが生成するプロジェクトに以下の変更を加えている

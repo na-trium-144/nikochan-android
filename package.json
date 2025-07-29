@@ -1,0 +1,12 @@
+{
+  "name": "nikochan-android",
+  "scripts": {
+    "update": "bubblewrap update && npm run pngquant",
+    "update-skip": "bubblewrap update --skipVersionUpgrade && npm run pngquant",
+    "pngquant": "pngquant --ext .png --speed 1 $(find . -name '*.png' -not -path './node_modules/*') --force",
+    "build": "bubblewrap build"
+  },
+  "dependencies": {
+    "@bubblewrap/cli": "^1.23.0"
+  }
+}
