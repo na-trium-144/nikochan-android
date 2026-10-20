@@ -20,8 +20,8 @@
     "path": "./signing.keystore",
     "alias": "my-key-alias"
   },
-  "appVersionName": "25.07.31",
-  "appVersionCode": 7,
+  "appVersionName": "26.10.21",
+  "appVersionCode": 8,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://nikochan.utcode.net/manifest.webmanifest",
@@ -42,5 +42,6 @@
   "protocolHandlers": [],
   "fileHandlers": [],
   "launchHandlerClientMode": "",
-  "appVersion": "25.07.31"
+  "displayOverride": [],
+  "appVersion": "26.10.21"
 }

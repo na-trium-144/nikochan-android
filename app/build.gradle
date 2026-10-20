@@ -56,9 +56,9 @@ android {
     defaultConfig {
         applicationId "net.utcode.nikochan.twa"
         minSdkVersion 24
-        targetSdkVersion 35
-        versionCode 7
-        versionName "25.07.31"
+        targetSdkVersion 36
+        versionCode 8
+        versionName "26.10.21"
 
         // The name for the application
         resValue "string", "appName", twaManifest.name
@@ -211,7 +211,7 @@ repositories {
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     
-        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.6.2'
+        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.7.4'
     
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.3'
     implementation 'com.google.android.play:review:2.0.2'

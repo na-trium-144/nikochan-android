@@ -7,6 +7,6 @@
     "build": "bubblewrap build"
   },
   "dependencies": {
-    "@bubblewrap/cli": "^1.23.0"
+    "@bubblewrap/cli": "^1.27.0"
   }
 }
